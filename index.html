@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CAC Business Services Nigeria</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<header>
+  <nav>
+    <h2 class="logo">YOUR TRUSTED CAC AGENT</h2>
+    <ul>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <h1>Register Your Business Easily in Nigeria</h1>
+  <p>Fast, Affordable & Reliable CAC Services</p>
+
+  <a id="whatsappBtn" class="btn">WhatsApp Us Now</a>
+</section>
+
+<!-- SERVICES -->
+<section id="services" class="services">
+  <h2>Our Services</h2>
+
+  <div class="services-container">
+
+    <div class="card">
+      <h3>Business Name Registration</h3>
+      <p>Register your business name quickly and legally with expert assistance.</p>
+      <button onclick="sendWhatsApp('Business Name Registration')">Request Service</button>
+    </div>
+
+    <div class="card">
+      <h3>Company Incorporation</h3>
+      <p>We help you register LTD and other company types without stress.</p>
+      <button onclick="sendWhatsApp('Company Incorporation')">Request Service</button>
+    </div>
+
+    <div class="card">
+      <h3>Business Name Search</h3>
+      <p>Check availability of your business name before registration.</p>
+      <button onclick="sendWhatsApp('Business Name Search')">Request Service</button>
+    </div>
+
+    <div class="card">
+      <h3>Annual Returns / Renewal</h3>
+      <p>Keep your business active and compliant with CAC regulations.</p>
+      <button onclick="sendWhatsApp('Annual Returns / Renewal')">Request Service</button>
+    </div>
+
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="about">
+  <h2>About Us</h2>
+  <p>
+    We help individuals and businesses register and manage their businesses in Nigeria.
+    We are independent agents and not affiliated with CAC.
+  </p>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="contact">
+  <h2>Contact Us</h2>
+
+<form id="contactForm">
+  <input type="text" id="name" placeholder="Your Name" required>
+  <input type="tel" id="phone" placeholder="Phone Number" required>
+  
+  <select id="serviceSelect" required>
+    <option value="">Select Service</option>
+    <option>Business Registration</option>
+    <option>Company Incorporation</option>
+    <option>Renewal</option>
+    <option>others</option>
+  </select>
+
+  <textarea id="message" placeholder="Message"></textarea>
+
+  <button type="submit">Send via WhatsApp</button>
+</form>
+
+  <div class="contact-buttons">
+    <a id="smsBtn" class="btn">Send SMS</a>
+  </div>
+</section>
+
+<!-- FLOATING WHATSAPP -->
+<a id="floatingWhatsapp" class="floating-btn" target="_blank">💬</a>
+<footer>
+  <p>© 2026 YOUR TRUSTED CAC AGENT | All Rights Reserved</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
